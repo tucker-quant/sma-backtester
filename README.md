@@ -20,4 +20,4 @@ Does following a 50-day moving average beat simply holding SPY? This project tes
 
 ## What I learned
 
-Holding beats this single rule in the long run so with hindsight holding is better, but mentally the rule will make indivduals feel better because they wont see such dramatic dips with the market. 
+In the long run, holding beats this single rule; in hindsight, holding is better, but mentally the rule helps because people won't see such dramatic market dips. 
